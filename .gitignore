@@ -1,0 +1,46 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node / Web build
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Python caches & virtualenvs
+**/__pycache__/
+*.py[cod]
+.venv/
+ml/.venv/
+ml/.cache/
+
+# Datasets & video files (excluded from GitHub)
+ml/data/
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.AVI
+
+# Training checkpoints / temporary weights
+ml/models/*.pt
+ml/models/*.pth
+ml/models/deploy_seeds/

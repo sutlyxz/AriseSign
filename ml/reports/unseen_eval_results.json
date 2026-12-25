@@ -1,0 +1,2691 @@
+{
+  "model_path": "public/models/tsl/tsl_model.onnx",
+  "model_version": "exp12g_mild128_hflip15_facedrop05_70_347_ens3",
+  "input_shape": [
+    1,
+    60,
+    347
+  ],
+  "num_eval_classes": 15,
+  "total_clips": 45,
+  "skipped_folders": [],
+  "thai_font_used": "Leelawadee UI",
+  "raw_metrics": {
+    "correct": 39,
+    "total": 45,
+    "top1_accuracy": 0.8667,
+    "macro_f1": 0.8648,
+    "top3_accuracy": 0.9778
+  },
+  "guardrail_metrics": {
+    "source": "src/tsl/types.ts defaults (fallback; thresholds not present in inference_config.json)",
+    "thresholds": {
+      "conf_threshold": 0.7,
+      "margin_threshold": 0.25,
+      "max_null_prob": 0.2
+    },
+    "accepted": 29,
+    "rejected": 16,
+    "accepted_correct": 27,
+    "false_positives": 2,
+    "accepted_accuracy": 0.931,
+    "end_to_end_accuracy": 0.6,
+    "reject_reason_counts": {
+      "low_conf": 16,
+      "low_margin": 7,
+      "pred_null": 2
+    }
+  },
+  "per_class": [
+    {
+      "class_id": "กิน_var_1",
+      "display_th": "กิน",
+      "support": 3,
+      "correct_raw": 3,
+      "accuracy_raw": 1.0,
+      "precision_raw": 1.0,
+      "recall_raw": 1.0,
+      "f1_raw": 1.0,
+      "accepted": 3,
+      "accepted_correct": 3,
+      "rejected": 0
+    },
+    {
+      "class_id": "ขนมปัง_var_1",
+      "display_th": "ขนมปัง",
+      "support": 3,
+      "correct_raw": 3,
+      "accuracy_raw": 1.0,
+      "precision_raw": 1.0,
+      "recall_raw": 1.0,
+      "f1_raw": 1.0,
+      "accepted": 3,
+      "accepted_correct": 3,
+      "rejected": 0
+    },
+    {
+      "class_id": "ขอบคุณ_เปิดมือสองข้าง",
+      "display_th": "ขอบคุณ",
+      "support": 3,
+      "correct_raw": 3,
+      "accuracy_raw": 1.0,
+      "precision_raw": 1.0,
+      "recall_raw": 1.0,
+      "f1_raw": 1.0,
+      "accepted": 3,
+      "accepted_correct": 3,
+      "rejected": 0
+    },
+    {
+      "class_id": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+      "display_th": "ขอโทษ",
+      "support": 3,
+      "correct_raw": 1,
+      "accuracy_raw": 0.3333,
+      "precision_raw": 0.5,
+      "recall_raw": 0.3333,
+      "f1_raw": 0.4,
+      "accepted": 3,
+      "accepted_correct": 1,
+      "rejected": 0
+    },
+    {
+      "class_id": "คุณ_var_1",
+      "display_th": "คุณ",
+      "support": 3,
+      "correct_raw": 3,
+      "accuracy_raw": 1.0,
+      "precision_raw": 1.0,
+      "recall_raw": 1.0,
+      "f1_raw": 1.0,
+      "accepted": 1,
+      "accepted_correct": 1,
+      "rejected": 2
+    },
+    {
+      "class_id": "ฉัน_var_1",
+      "display_th": "ฉัน (ทั่วไป)",
+      "support": 3,
+      "correct_raw": 3,
+      "accuracy_raw": 1.0,
+      "precision_raw": 1.0,
+      "recall_raw": 1.0,
+      "f1_raw": 1.0,
+      "accepted": 3,
+      "accepted_correct": 3,
+      "rejected": 0
+    },
+    {
+      "class_id": "ชอบ_var_1",
+      "display_th": "ชอบ",
+      "support": 3,
+      "correct_raw": 3,
+      "accuracy_raw": 1.0,
+      "precision_raw": 1.0,
+      "recall_raw": 1.0,
+      "f1_raw": 1.0,
+      "accepted": 3,
+      "accepted_correct": 3,
+      "rejected": 0
+    },
+    {
+      "class_id": "ตลาด_var_4",
+      "display_th": "ตลาด",
+      "support": 3,
+      "correct_raw": 3,
+      "accuracy_raw": 1.0,
+      "precision_raw": 1.0,
+      "recall_raw": 1.0,
+      "f1_raw": 1.0,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "rejected": 3
+    },
+    {
+      "class_id": "ทำไม_var_1",
+      "display_th": "ทำไม",
+      "support": 3,
+      "correct_raw": 3,
+      "accuracy_raw": 1.0,
+      "precision_raw": 1.0,
+      "recall_raw": 1.0,
+      "f1_raw": 1.0,
+      "accepted": 3,
+      "accepted_correct": 3,
+      "rejected": 0
+    },
+    {
+      "class_id": "น้ำ_var_1",
+      "display_th": "น้ำ",
+      "support": 3,
+      "correct_raw": 3,
+      "accuracy_raw": 1.0,
+      "precision_raw": 1.0,
+      "recall_raw": 1.0,
+      "f1_raw": 1.0,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "rejected": 3
+    },
+    {
+      "class_id": "อะไร_var_1",
+      "display_th": "อะไร",
+      "support": 3,
+      "correct_raw": 3,
+      "accuracy_raw": 1.0,
+      "precision_raw": 1.0,
+      "recall_raw": 1.0,
+      "f1_raw": 1.0,
+      "accepted": 1,
+      "accepted_correct": 1,
+      "rejected": 2
+    },
+    {
+      "class_id": "เธอ_บุลคคลที่สาม",
+      "display_th": "เธอ",
+      "support": 3,
+      "correct_raw": 3,
+      "accuracy_raw": 1.0,
+      "precision_raw": 1.0,
+      "recall_raw": 1.0,
+      "f1_raw": 1.0,
+      "accepted": 3,
+      "accepted_correct": 3,
+      "rejected": 0
+    },
+    {
+      "class_id": "เหนื่อย_var_1",
+      "display_th": "เหนื่อย",
+      "support": 3,
+      "correct_raw": 0,
+      "accuracy_raw": 0.0,
+      "precision_raw": 0.0,
+      "recall_raw": 0.0,
+      "f1_raw": 0.0,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "rejected": 3
+    },
+    {
+      "class_id": "โรงเรียน_var_1",
+      "display_th": "โรงเรียน",
+      "support": 3,
+      "correct_raw": 2,
+      "accuracy_raw": 0.6667,
+      "precision_raw": 0.5,
+      "recall_raw": 0.6667,
+      "f1_raw": 0.5714,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "rejected": 3
+    },
+    {
+      "class_id": "ไป_var_2",
+      "display_th": "ไป",
+      "support": 3,
+      "correct_raw": 3,
+      "accuracy_raw": 1.0,
+      "precision_raw": 1.0,
+      "recall_raw": 1.0,
+      "f1_raw": 1.0,
+      "accepted": 3,
+      "accepted_correct": 3,
+      "rejected": 0
+    }
+  ],
+  "misclassified": [
+    {
+      "path": "ml/data/test_unseen/ขอโทษ_อายุเท่ากันหรือน้อยกว่า/02.MOV",
+      "filename": "02.MOV",
+      "true_label": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+      "true_display_th": "ขอโทษ",
+      "pred_label": "โรงเรียน_var_1",
+      "pred_display_th": "โรงเรียน",
+      "top1_conf": 0.7118,
+      "margin": 0.5287,
+      "p_null": 0.0005,
+      "top3": [
+        {
+          "label": "โรงเรียน_var_1",
+          "display_th": "โรงเรียน",
+          "prob": 0.7118
+        },
+        {
+          "label": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+          "display_th": "ขอโทษ",
+          "prob": 0.1831
+        },
+        {
+          "label": "มะม่วง_var_1",
+          "display_th": "มะม่วง",
+          "prob": 0.0081
+        }
+      ],
+      "correct_raw": false,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.5333,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 115,
+        "processed_frames": 115,
+        "fps": 27.447,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ขอโทษ_อายุเท่ากันหรือน้อยกว่า/03.MOV",
+      "filename": "03.MOV",
+      "true_label": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+      "true_display_th": "ขอโทษ",
+      "pred_label": "โรงเรียน_var_1",
+      "pred_display_th": "โรงเรียน",
+      "top1_conf": 0.7875,
+      "margin": 0.6972,
+      "p_null": 0.0006,
+      "top3": [
+        {
+          "label": "โรงเรียน_var_1",
+          "display_th": "โรงเรียน",
+          "prob": 0.7875
+        },
+        {
+          "label": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+          "display_th": "ขอโทษ",
+          "prob": 0.0903
+        },
+        {
+          "label": "มะม่วง_var_1",
+          "display_th": "มะม่วง",
+          "prob": 0.0128
+        }
+      ],
+      "correct_raw": false,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.6167,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 112,
+        "processed_frames": 112,
+        "fps": 27.574,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/เหนื่อย_var_1/01.MOV",
+      "filename": "01.MOV",
+      "true_label": "เหนื่อย_var_1",
+      "true_display_th": "เหนื่อย",
+      "pred_label": "null_act",
+      "pred_display_th": "ว่าง / ไม่ใช่ท่าภาษามือ",
+      "top1_conf": 0.1846,
+      "margin": 0.056,
+      "p_null": 0.1846,
+      "top3": [
+        {
+          "label": "null_act",
+          "display_th": "ว่าง / ไม่ใช่ท่าภาษามือ",
+          "prob": 0.1846
+        },
+        {
+          "label": "เหนื่อย_var_1",
+          "display_th": "เหนื่อย",
+          "prob": 0.1286
+        },
+        {
+          "label": "ร้อน_สองมือ",
+          "display_th": "ร้อน",
+          "prob": 0.0934
+        }
+      ],
+      "correct_raw": false,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "pred_null",
+        "low_conf",
+        "low_margin"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.5,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 109,
+        "processed_frames": 109,
+        "fps": 28.703,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/เหนื่อย_var_1/02.MOV",
+      "filename": "02.MOV",
+      "true_label": "เหนื่อย_var_1",
+      "true_display_th": "เหนื่อย",
+      "pred_label": "null_act",
+      "pred_display_th": "ว่าง / ไม่ใช่ท่าภาษามือ",
+      "top1_conf": 0.194,
+      "margin": 0.0706,
+      "p_null": 0.194,
+      "top3": [
+        {
+          "label": "null_act",
+          "display_th": "ว่าง / ไม่ใช่ท่าภาษามือ",
+          "prob": 0.194
+        },
+        {
+          "label": "ร้อน_สองมือ",
+          "display_th": "ร้อน",
+          "prob": 0.1234
+        },
+        {
+          "label": "เหนื่อย_var_1",
+          "display_th": "เหนื่อย",
+          "prob": 0.1051
+        }
+      ],
+      "correct_raw": false,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "pred_null",
+        "low_conf",
+        "low_margin"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.6,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 93,
+        "processed_frames": 93,
+        "fps": 27.13,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/เหนื่อย_var_1/03.MOV",
+      "filename": "03.MOV",
+      "true_label": "เหนื่อย_var_1",
+      "true_display_th": "เหนื่อย",
+      "pred_label": "ร้อน_สองมือ",
+      "pred_display_th": "ร้อน",
+      "top1_conf": 0.1241,
+      "margin": 0.0053,
+      "p_null": 0.1017,
+      "top3": [
+        {
+          "label": "ร้อน_สองมือ",
+          "display_th": "ร้อน",
+          "prob": 0.1241
+        },
+        {
+          "label": "เรียน_var_1",
+          "display_th": "เรียน",
+          "prob": 0.1188
+        },
+        {
+          "label": "null_act",
+          "display_th": "ว่าง / ไม่ใช่ท่าภาษามือ",
+          "prob": 0.1017
+        }
+      ],
+      "correct_raw": false,
+      "in_top3": false,
+      "accepted": false,
+      "reject_reasons": [
+        "low_conf",
+        "low_margin"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.6333,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 264,
+        "processed_frames": 120,
+        "fps": 28.464,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/โรงเรียน_var_1/02.MOV",
+      "filename": "02.MOV",
+      "true_label": "โรงเรียน_var_1",
+      "true_display_th": "โรงเรียน",
+      "pred_label": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+      "pred_display_th": "ขอโทษ",
+      "top1_conf": 0.5249,
+      "margin": 0.4282,
+      "p_null": 0.001,
+      "top3": [
+        {
+          "label": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+          "display_th": "ขอโทษ",
+          "prob": 0.5249
+        },
+        {
+          "label": "โรงเรียน_var_1",
+          "display_th": "โรงเรียน",
+          "prob": 0.0968
+        },
+        {
+          "label": "แต่งงาน_var_1",
+          "display_th": "แต่งงาน",
+          "prob": 0.035
+        }
+      ],
+      "correct_raw": false,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "low_conf"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.5667,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 144,
+        "processed_frames": 120,
+        "fps": 29.307,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    }
+  ],
+  "clips": [
+    {
+      "path": "ml/data/test_unseen/กิน_var_1/01.mov",
+      "filename": "01.mov",
+      "true_label": "กิน_var_1",
+      "true_display_th": "กิน",
+      "pred_label": "กิน_var_1",
+      "pred_display_th": "กิน",
+      "top1_conf": 0.9703,
+      "margin": 0.9688,
+      "p_null": 0.0008,
+      "top3": [
+        {
+          "label": "กิน_var_1",
+          "display_th": "กิน",
+          "prob": 0.9703
+        },
+        {
+          "label": "หูหนวก_var_2",
+          "display_th": "หูหนวก",
+          "prob": 0.0015
+        },
+        {
+          "label": "กรุงเทพ_var_1",
+          "display_th": "กรุงเทพ",
+          "prob": 0.001
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.5167,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 111,
+        "processed_frames": 111,
+        "fps": 30.0,
+        "height": 540,
+        "width": 960,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/กิน_var_1/02.mov",
+      "filename": "02.mov",
+      "true_label": "กิน_var_1",
+      "true_display_th": "กิน",
+      "pred_label": "กิน_var_1",
+      "pred_display_th": "กิน",
+      "top1_conf": 0.9615,
+      "margin": 0.9596,
+      "p_null": 0.0007,
+      "top3": [
+        {
+          "label": "กิน_var_1",
+          "display_th": "กิน",
+          "prob": 0.9615
+        },
+        {
+          "label": "เช้า_var_1",
+          "display_th": "เช้า",
+          "prob": 0.0019
+        },
+        {
+          "label": "หูหนวก_var_2",
+          "display_th": "หูหนวก",
+          "prob": 0.0017
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.55,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 117,
+        "processed_frames": 117,
+        "fps": 29.847,
+        "height": 540,
+        "width": 960,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/กิน_var_1/03.mov",
+      "filename": "03.mov",
+      "true_label": "กิน_var_1",
+      "true_display_th": "กิน",
+      "pred_label": "กิน_var_1",
+      "pred_display_th": "กิน",
+      "top1_conf": 0.9711,
+      "margin": 0.9697,
+      "p_null": 0.0008,
+      "top3": [
+        {
+          "label": "กิน_var_1",
+          "display_th": "กิน",
+          "prob": 0.9711
+        },
+        {
+          "label": "หูหนวก_var_2",
+          "display_th": "หูหนวก",
+          "prob": 0.0014
+        },
+        {
+          "label": "อยู่บ้าน_var_1",
+          "display_th": "อยู่บ้าน",
+          "prob": 0.0009
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.45,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 128,
+        "processed_frames": 120,
+        "fps": 29.825,
+        "height": 540,
+        "width": 960,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ขนมปัง_var_1/01.MOV",
+      "filename": "01.MOV",
+      "true_label": "ขนมปัง_var_1",
+      "true_display_th": "ขนมปัง",
+      "pred_label": "ขนมปัง_var_1",
+      "pred_display_th": "ขนมปัง",
+      "top1_conf": 0.8187,
+      "margin": 0.7917,
+      "p_null": 0.0012,
+      "top3": [
+        {
+          "label": "ขนมปัง_var_1",
+          "display_th": "ขนมปัง",
+          "prob": 0.8187
+        },
+        {
+          "label": "เหนื่อย_var_1",
+          "display_th": "เหนื่อย",
+          "prob": 0.027
+        },
+        {
+          "label": "ชื่อ_var_1",
+          "display_th": "ชื่อ",
+          "prob": 0.016
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.7,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 140,
+        "processed_frames": 120,
+        "fps": 29.375,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ขนมปัง_var_1/02.MOV",
+      "filename": "02.MOV",
+      "true_label": "ขนมปัง_var_1",
+      "true_display_th": "ขนมปัง",
+      "pred_label": "ขนมปัง_var_1",
+      "pred_display_th": "ขนมปัง",
+      "top1_conf": 0.8223,
+      "margin": 0.7942,
+      "p_null": 0.0016,
+      "top3": [
+        {
+          "label": "ขนมปัง_var_1",
+          "display_th": "ขนมปัง",
+          "prob": 0.8223
+        },
+        {
+          "label": "เหนื่อย_var_1",
+          "display_th": "เหนื่อย",
+          "prob": 0.028
+        },
+        {
+          "label": "ชื่อ_var_1",
+          "display_th": "ชื่อ",
+          "prob": 0.0136
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.6833,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 161,
+        "processed_frames": 120,
+        "fps": 27.937,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ขนมปัง_var_1/03.MOV",
+      "filename": "03.MOV",
+      "true_label": "ขนมปัง_var_1",
+      "true_display_th": "ขนมปัง",
+      "pred_label": "ขนมปัง_var_1",
+      "pred_display_th": "ขนมปัง",
+      "top1_conf": 0.7976,
+      "margin": 0.782,
+      "p_null": 0.0018,
+      "top3": [
+        {
+          "label": "ขนมปัง_var_1",
+          "display_th": "ขนมปัง",
+          "prob": 0.7976
+        },
+        {
+          "label": "เหนื่อย_var_1",
+          "display_th": "เหนื่อย",
+          "prob": 0.0156
+        },
+        {
+          "label": "ชื่อ_var_1",
+          "display_th": "ชื่อ",
+          "prob": 0.0119
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.6667,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 139,
+        "processed_frames": 120,
+        "fps": 28.048,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ขอบคุณ_เปิดมือสองข้าง/01.MOV",
+      "filename": "01.MOV",
+      "true_label": "ขอบคุณ_เปิดมือสองข้าง",
+      "true_display_th": "ขอบคุณ",
+      "pred_label": "ขอบคุณ_เปิดมือสองข้าง",
+      "pred_display_th": "ขอบคุณ",
+      "top1_conf": 0.9638,
+      "margin": 0.9623,
+      "p_null": 0.0004,
+      "top3": [
+        {
+          "label": "ขอบคุณ_เปิดมือสองข้าง",
+          "display_th": "ขอบคุณ",
+          "prob": 0.9638
+        },
+        {
+          "label": "กรุงเทพ_var_1",
+          "display_th": "กรุงเทพ",
+          "prob": 0.0015
+        },
+        {
+          "label": "น้า_var_1",
+          "display_th": "น้า",
+          "prob": 0.0012
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.5667,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 112,
+        "processed_frames": 112,
+        "fps": 26.978,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ขอบคุณ_เปิดมือสองข้าง/02.MOV",
+      "filename": "02.MOV",
+      "true_label": "ขอบคุณ_เปิดมือสองข้าง",
+      "true_display_th": "ขอบคุณ",
+      "pred_label": "ขอบคุณ_เปิดมือสองข้าง",
+      "pred_display_th": "ขอบคุณ",
+      "top1_conf": 0.9586,
+      "margin": 0.9566,
+      "p_null": 0.0005,
+      "top3": [
+        {
+          "label": "ขอบคุณ_เปิดมือสองข้าง",
+          "display_th": "ขอบคุณ",
+          "prob": 0.9586
+        },
+        {
+          "label": "กรุงเทพ_var_1",
+          "display_th": "กรุงเทพ",
+          "prob": 0.0021
+        },
+        {
+          "label": "น้า_var_1",
+          "display_th": "น้า",
+          "prob": 0.0015
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.5833,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 118,
+        "processed_frames": 118,
+        "fps": 29.268,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ขอบคุณ_เปิดมือสองข้าง/03.MOV",
+      "filename": "03.MOV",
+      "true_label": "ขอบคุณ_เปิดมือสองข้าง",
+      "true_display_th": "ขอบคุณ",
+      "pred_label": "ขอบคุณ_เปิดมือสองข้าง",
+      "pred_display_th": "ขอบคุณ",
+      "top1_conf": 0.9658,
+      "margin": 0.9642,
+      "p_null": 0.0003,
+      "top3": [
+        {
+          "label": "ขอบคุณ_เปิดมือสองข้าง",
+          "display_th": "ขอบคุณ",
+          "prob": 0.9658
+        },
+        {
+          "label": "น้า_var_1",
+          "display_th": "น้า",
+          "prob": 0.0016
+        },
+        {
+          "label": "ร้อน_สองมือ",
+          "display_th": "ร้อน",
+          "prob": 0.001
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.6,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 116,
+        "processed_frames": 116,
+        "fps": 27.574,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ขอโทษ_อายุเท่ากันหรือน้อยกว่า/01.MOV",
+      "filename": "01.MOV",
+      "true_label": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+      "true_display_th": "ขอโทษ",
+      "pred_label": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+      "pred_display_th": "ขอโทษ",
+      "top1_conf": 0.9648,
+      "margin": 0.9627,
+      "p_null": 0.0002,
+      "top3": [
+        {
+          "label": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+          "display_th": "ขอโทษ",
+          "prob": 0.9648
+        },
+        {
+          "label": "โรงเรียน_var_1",
+          "display_th": "โรงเรียน",
+          "prob": 0.0021
+        },
+        {
+          "label": "เรียน_var_1",
+          "display_th": "เรียน",
+          "prob": 0.0017
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.6167,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 125,
+        "processed_frames": 120,
+        "fps": 27.632,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ขอโทษ_อายุเท่ากันหรือน้อยกว่า/02.MOV",
+      "filename": "02.MOV",
+      "true_label": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+      "true_display_th": "ขอโทษ",
+      "pred_label": "โรงเรียน_var_1",
+      "pred_display_th": "โรงเรียน",
+      "top1_conf": 0.7118,
+      "margin": 0.5287,
+      "p_null": 0.0005,
+      "top3": [
+        {
+          "label": "โรงเรียน_var_1",
+          "display_th": "โรงเรียน",
+          "prob": 0.7118
+        },
+        {
+          "label": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+          "display_th": "ขอโทษ",
+          "prob": 0.1831
+        },
+        {
+          "label": "มะม่วง_var_1",
+          "display_th": "มะม่วง",
+          "prob": 0.0081
+        }
+      ],
+      "correct_raw": false,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.5333,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 115,
+        "processed_frames": 115,
+        "fps": 27.447,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ขอโทษ_อายุเท่ากันหรือน้อยกว่า/03.MOV",
+      "filename": "03.MOV",
+      "true_label": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+      "true_display_th": "ขอโทษ",
+      "pred_label": "โรงเรียน_var_1",
+      "pred_display_th": "โรงเรียน",
+      "top1_conf": 0.7875,
+      "margin": 0.6972,
+      "p_null": 0.0006,
+      "top3": [
+        {
+          "label": "โรงเรียน_var_1",
+          "display_th": "โรงเรียน",
+          "prob": 0.7875
+        },
+        {
+          "label": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+          "display_th": "ขอโทษ",
+          "prob": 0.0903
+        },
+        {
+          "label": "มะม่วง_var_1",
+          "display_th": "มะม่วง",
+          "prob": 0.0128
+        }
+      ],
+      "correct_raw": false,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.6167,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 112,
+        "processed_frames": 112,
+        "fps": 27.574,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/คุณ_var_1/01.mov",
+      "filename": "01.mov",
+      "true_label": "คุณ_var_1",
+      "true_display_th": "คุณ",
+      "pred_label": "คุณ_var_1",
+      "pred_display_th": "คุณ",
+      "top1_conf": 0.5175,
+      "margin": 0.2552,
+      "p_null": 0.0009,
+      "top3": [
+        {
+          "label": "คุณ_var_1",
+          "display_th": "คุณ",
+          "prob": 0.5175
+        },
+        {
+          "label": "แฟน_var_1",
+          "display_th": "แฟน",
+          "prob": 0.2622
+        },
+        {
+          "label": "ถาม_ทำท่ามือถามไปยังผู้นั้น",
+          "display_th": "ถาม",
+          "prob": 0.026
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "low_conf"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.5,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 81,
+        "processed_frames": 81,
+        "fps": 29.981,
+        "height": 540,
+        "width": 960,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/คุณ_var_1/02.mov",
+      "filename": "02.mov",
+      "true_label": "คุณ_var_1",
+      "true_display_th": "คุณ",
+      "pred_label": "คุณ_var_1",
+      "pred_display_th": "คุณ",
+      "top1_conf": 0.5409,
+      "margin": 0.4556,
+      "p_null": 0.0015,
+      "top3": [
+        {
+          "label": "คุณ_var_1",
+          "display_th": "คุณ",
+          "prob": 0.5409
+        },
+        {
+          "label": "แฟน_var_1",
+          "display_th": "แฟน",
+          "prob": 0.0853
+        },
+        {
+          "label": "ถาม_ทำท่ามือถามไปยังผู้นั้น",
+          "display_th": "ถาม",
+          "prob": 0.0616
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "low_conf"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.4833,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 123,
+        "processed_frames": 120,
+        "fps": 29.939,
+        "height": 540,
+        "width": 960,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/คุณ_var_1/03.mov",
+      "filename": "03.mov",
+      "true_label": "คุณ_var_1",
+      "true_display_th": "คุณ",
+      "pred_label": "คุณ_var_1",
+      "pred_display_th": "คุณ",
+      "top1_conf": 0.8714,
+      "margin": 0.8372,
+      "p_null": 0.0003,
+      "top3": [
+        {
+          "label": "คุณ_var_1",
+          "display_th": "คุณ",
+          "prob": 0.8714
+        },
+        {
+          "label": "แฟน_var_1",
+          "display_th": "แฟน",
+          "prob": 0.0341
+        },
+        {
+          "label": "ถาม_ทำท่ามือถามไปยังผู้นั้น",
+          "display_th": "ถาม",
+          "prob": 0.0182
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.45,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 108,
+        "processed_frames": 108,
+        "fps": 29.876,
+        "height": 540,
+        "width": 960,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ฉัน_var_1/01.mov",
+      "filename": "01.mov",
+      "true_label": "ฉัน_var_1",
+      "true_display_th": "ฉัน (ทั่วไป)",
+      "pred_label": "ฉัน_var_1",
+      "pred_display_th": "ฉัน (ทั่วไป)",
+      "top1_conf": 0.9018,
+      "margin": 0.8818,
+      "p_null": 0.02,
+      "top3": [
+        {
+          "label": "ฉัน_var_1",
+          "display_th": "ฉัน (ทั่วไป)",
+          "prob": 0.9018
+        },
+        {
+          "label": "null_act",
+          "display_th": "ว่าง / ไม่ใช่ท่าภาษามือ",
+          "prob": 0.02
+        },
+        {
+          "label": "หูหนวก_var_2",
+          "display_th": "หูหนวก",
+          "prob": 0.0035
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.65,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 87,
+        "processed_frames": 87,
+        "fps": 29.812,
+        "height": 540,
+        "width": 960,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ฉัน_var_1/02.mov",
+      "filename": "02.mov",
+      "true_label": "ฉัน_var_1",
+      "true_display_th": "ฉัน (ทั่วไป)",
+      "pred_label": "ฉัน_var_1",
+      "pred_display_th": "ฉัน (ทั่วไป)",
+      "top1_conf": 0.9174,
+      "margin": 0.901,
+      "p_null": 0.0164,
+      "top3": [
+        {
+          "label": "ฉัน_var_1",
+          "display_th": "ฉัน (ทั่วไป)",
+          "prob": 0.9174
+        },
+        {
+          "label": "null_act",
+          "display_th": "ว่าง / ไม่ใช่ท่าภาษามือ",
+          "prob": 0.0164
+        },
+        {
+          "label": "หูหนวก_var_2",
+          "display_th": "หูหนวก",
+          "prob": 0.003
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.5833,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 122,
+        "processed_frames": 120,
+        "fps": 29.78,
+        "height": 540,
+        "width": 960,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ฉัน_var_1/03.mov",
+      "filename": "03.mov",
+      "true_label": "ฉัน_var_1",
+      "true_display_th": "ฉัน (ทั่วไป)",
+      "pred_label": "ฉัน_var_1",
+      "pred_display_th": "ฉัน (ทั่วไป)",
+      "top1_conf": 0.9212,
+      "margin": 0.9146,
+      "p_null": 0.0066,
+      "top3": [
+        {
+          "label": "ฉัน_var_1",
+          "display_th": "ฉัน (ทั่วไป)",
+          "prob": 0.9212
+        },
+        {
+          "label": "null_act",
+          "display_th": "ว่าง / ไม่ใช่ท่าภาษามือ",
+          "prob": 0.0066
+        },
+        {
+          "label": "ตลาด_var_4",
+          "display_th": "ตลาด",
+          "prob": 0.0026
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.6333,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 96,
+        "processed_frames": 96,
+        "fps": 29.984,
+        "height": 540,
+        "width": 960,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ชอบ_var_1/01.MOV",
+      "filename": "01.MOV",
+      "true_label": "ชอบ_var_1",
+      "true_display_th": "ชอบ",
+      "pred_label": "ชอบ_var_1",
+      "pred_display_th": "ชอบ",
+      "top1_conf": 0.9284,
+      "margin": 0.9241,
+      "p_null": 0.0006,
+      "top3": [
+        {
+          "label": "ชอบ_var_1",
+          "display_th": "ชอบ",
+          "prob": 0.9284
+        },
+        {
+          "label": "ฉัน_var_2",
+          "display_th": "ฉัน (คนสนิท)",
+          "prob": 0.0043
+        },
+        {
+          "label": "โสด_var_1",
+          "display_th": "โสด",
+          "prob": 0.0032
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.65,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 128,
+        "processed_frames": 120,
+        "fps": 29.257,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ชอบ_var_1/02.MOV",
+      "filename": "02.MOV",
+      "true_label": "ชอบ_var_1",
+      "true_display_th": "ชอบ",
+      "pred_label": "ชอบ_var_1",
+      "pred_display_th": "ชอบ",
+      "top1_conf": 0.8967,
+      "margin": 0.8867,
+      "p_null": 0.0008,
+      "top3": [
+        {
+          "label": "ชอบ_var_1",
+          "display_th": "ชอบ",
+          "prob": 0.8967
+        },
+        {
+          "label": "ฉัน_var_2",
+          "display_th": "ฉัน (คนสนิท)",
+          "prob": 0.01
+        },
+        {
+          "label": "โสด_var_1",
+          "display_th": "โสด",
+          "prob": 0.0057
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.6333,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 149,
+        "processed_frames": 120,
+        "fps": 28.875,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ชอบ_var_1/03.MOV",
+      "filename": "03.MOV",
+      "true_label": "ชอบ_var_1",
+      "true_display_th": "ชอบ",
+      "pred_label": "ชอบ_var_1",
+      "pred_display_th": "ชอบ",
+      "top1_conf": 0.9014,
+      "margin": 0.892,
+      "p_null": 0.0007,
+      "top3": [
+        {
+          "label": "ชอบ_var_1",
+          "display_th": "ชอบ",
+          "prob": 0.9014
+        },
+        {
+          "label": "ฉัน_var_2",
+          "display_th": "ฉัน (คนสนิท)",
+          "prob": 0.0095
+        },
+        {
+          "label": "โสด_var_1",
+          "display_th": "โสด",
+          "prob": 0.0069
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.6,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 175,
+        "processed_frames": 120,
+        "fps": 28.141,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ตลาด_var_4/01.MOV",
+      "filename": "01.MOV",
+      "true_label": "ตลาด_var_4",
+      "true_display_th": "ตลาด",
+      "pred_label": "ตลาด_var_4",
+      "pred_display_th": "ตลาด",
+      "top1_conf": 0.4223,
+      "margin": 0.2275,
+      "p_null": 0.0019,
+      "top3": [
+        {
+          "label": "ตลาด_var_4",
+          "display_th": "ตลาด",
+          "prob": 0.4223
+        },
+        {
+          "label": "ถาม_ทำท่ามือถามไปยังผู้นั้น",
+          "display_th": "ถาม",
+          "prob": 0.1948
+        },
+        {
+          "label": "แม่_var_1",
+          "display_th": "แม่",
+          "prob": 0.0267
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "low_conf",
+        "low_margin"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.7833,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 185,
+        "processed_frames": 120,
+        "fps": 28.677,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ตลาด_var_4/02.MOV",
+      "filename": "02.MOV",
+      "true_label": "ตลาด_var_4",
+      "true_display_th": "ตลาด",
+      "pred_label": "ตลาด_var_4",
+      "pred_display_th": "ตลาด",
+      "top1_conf": 0.4944,
+      "margin": 0.411,
+      "p_null": 0.0041,
+      "top3": [
+        {
+          "label": "ตลาด_var_4",
+          "display_th": "ตลาด",
+          "prob": 0.4944
+        },
+        {
+          "label": "ถาม_ทำท่ามือถามไปยังผู้นั้น",
+          "display_th": "ถาม",
+          "prob": 0.0834
+        },
+        {
+          "label": "บ้าน_var_1",
+          "display_th": "บ้าน",
+          "prob": 0.0337
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "low_conf"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.8,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 177,
+        "processed_frames": 120,
+        "fps": 28.644,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ตลาด_var_4/03.MOV",
+      "filename": "03.MOV",
+      "true_label": "ตลาด_var_4",
+      "true_display_th": "ตลาด",
+      "pred_label": "ตลาด_var_4",
+      "pred_display_th": "ตลาด",
+      "top1_conf": 0.5985,
+      "margin": 0.534,
+      "p_null": 0.0029,
+      "top3": [
+        {
+          "label": "ตลาด_var_4",
+          "display_th": "ตลาด",
+          "prob": 0.5985
+        },
+        {
+          "label": "ถาม_ทำท่ามือถามไปยังผู้นั้น",
+          "display_th": "ถาม",
+          "prob": 0.0645
+        },
+        {
+          "label": "บ้าน_var_1",
+          "display_th": "บ้าน",
+          "prob": 0.0257
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "low_conf"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.75,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 178,
+        "processed_frames": 120,
+        "fps": 28.166,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ทำไม_var_1/01.MOV",
+      "filename": "01.MOV",
+      "true_label": "ทำไม_var_1",
+      "true_display_th": "ทำไม",
+      "pred_label": "ทำไม_var_1",
+      "pred_display_th": "ทำไม",
+      "top1_conf": 0.9696,
+      "margin": 0.968,
+      "p_null": 0.0001,
+      "top3": [
+        {
+          "label": "ทำไม_var_1",
+          "display_th": "ทำไม",
+          "prob": 0.9696
+        },
+        {
+          "label": "โกรธ_var_1",
+          "display_th": "โกรธ",
+          "prob": 0.0016
+        },
+        {
+          "label": "ยาย_var_1",
+          "display_th": "ยาย",
+          "prob": 0.0014
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.6833,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 100,
+        "processed_frames": 100,
+        "fps": 27.103,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ทำไม_var_1/02.MOV",
+      "filename": "02.MOV",
+      "true_label": "ทำไม_var_1",
+      "true_display_th": "ทำไม",
+      "pred_label": "ทำไม_var_1",
+      "pred_display_th": "ทำไม",
+      "top1_conf": 0.9772,
+      "margin": 0.9762,
+      "p_null": 0.0001,
+      "top3": [
+        {
+          "label": "ทำไม_var_1",
+          "display_th": "ทำไม",
+          "prob": 0.9772
+        },
+        {
+          "label": "สวัสดี_อายุเท่ากันหรือน้อยกว่า",
+          "display_th": "สวัสดี",
+          "prob": 0.0011
+        },
+        {
+          "label": "ยาย_var_1",
+          "display_th": "ยาย",
+          "prob": 0.0007
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.7167,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 102,
+        "processed_frames": 102,
+        "fps": 28.889,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ทำไม_var_1/03.MOV",
+      "filename": "03.MOV",
+      "true_label": "ทำไม_var_1",
+      "true_display_th": "ทำไม",
+      "pred_label": "ทำไม_var_1",
+      "pred_display_th": "ทำไม",
+      "top1_conf": 0.9741,
+      "margin": 0.9729,
+      "p_null": 0.0001,
+      "top3": [
+        {
+          "label": "ทำไม_var_1",
+          "display_th": "ทำไม",
+          "prob": 0.9741
+        },
+        {
+          "label": "สวัสดี_อายุเท่ากันหรือน้อยกว่า",
+          "display_th": "สวัสดี",
+          "prob": 0.0012
+        },
+        {
+          "label": "โกรธ_var_1",
+          "display_th": "โกรธ",
+          "prob": 0.0011
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.8,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 97,
+        "processed_frames": 97,
+        "fps": 28.598,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/น้ำ_var_1/01.MOV",
+      "filename": "01.MOV",
+      "true_label": "น้ำ_var_1",
+      "true_display_th": "น้ำ",
+      "pred_label": "น้ำ_var_1",
+      "pred_display_th": "น้ำ",
+      "top1_conf": 0.6804,
+      "margin": 0.5414,
+      "p_null": 0.0016,
+      "top3": [
+        {
+          "label": "น้ำ_var_1",
+          "display_th": "น้ำ",
+          "prob": 0.6804
+        },
+        {
+          "label": "ไก่_var_1",
+          "display_th": "ไก่",
+          "prob": 0.1389
+        },
+        {
+          "label": "ง่วง_var_1",
+          "display_th": "ง่วง",
+          "prob": 0.0083
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "low_conf"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.5833,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 91,
+        "processed_frames": 91,
+        "fps": 26.471,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/น้ำ_var_1/02.MOV",
+      "filename": "02.MOV",
+      "true_label": "น้ำ_var_1",
+      "true_display_th": "น้ำ",
+      "pred_label": "น้ำ_var_1",
+      "pred_display_th": "น้ำ",
+      "top1_conf": 0.2778,
+      "margin": 0.0486,
+      "p_null": 0.0027,
+      "top3": [
+        {
+          "label": "น้ำ_var_1",
+          "display_th": "น้ำ",
+          "prob": 0.2778
+        },
+        {
+          "label": "ไก่_var_1",
+          "display_th": "ไก่",
+          "prob": 0.2292
+        },
+        {
+          "label": "ง่วง_var_1",
+          "display_th": "ง่วง",
+          "prob": 0.0799
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "low_conf",
+        "low_margin"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.65,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 250,
+        "processed_frames": 120,
+        "fps": 29.036,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/น้ำ_var_1/03.MOV",
+      "filename": "03.MOV",
+      "true_label": "น้ำ_var_1",
+      "true_display_th": "น้ำ",
+      "pred_label": "น้ำ_var_1",
+      "pred_display_th": "น้ำ",
+      "top1_conf": 0.4635,
+      "margin": 0.1855,
+      "p_null": 0.002,
+      "top3": [
+        {
+          "label": "น้ำ_var_1",
+          "display_th": "น้ำ",
+          "prob": 0.4635
+        },
+        {
+          "label": "ไก่_var_1",
+          "display_th": "ไก่",
+          "prob": 0.278
+        },
+        {
+          "label": "ง่วง_var_1",
+          "display_th": "ง่วง",
+          "prob": 0.0247
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "low_conf",
+        "low_margin"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.6,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 116,
+        "processed_frames": 116,
+        "fps": 28.168,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/อะไร_var_1/01.MOV",
+      "filename": "01.MOV",
+      "true_label": "อะไร_var_1",
+      "true_display_th": "อะไร",
+      "pred_label": "อะไร_var_1",
+      "pred_display_th": "อะไร",
+      "top1_conf": 0.7176,
+      "margin": 0.6625,
+      "p_null": 0.003,
+      "top3": [
+        {
+          "label": "อะไร_var_1",
+          "display_th": "อะไร",
+          "prob": 0.7176
+        },
+        {
+          "label": "ที่ไหน_var_1",
+          "display_th": "ที่ไหน",
+          "prob": 0.0551
+        },
+        {
+          "label": "ด้วยกัน_var_1",
+          "display_th": "ด้วยกัน",
+          "prob": 0.0257
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.5667,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 109,
+        "processed_frames": 109,
+        "fps": 29.23,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/อะไร_var_1/02.MOV",
+      "filename": "02.MOV",
+      "true_label": "อะไร_var_1",
+      "true_display_th": "อะไร",
+      "pred_label": "อะไร_var_1",
+      "pred_display_th": "อะไร",
+      "top1_conf": 0.4955,
+      "margin": 0.3273,
+      "p_null": 0.0041,
+      "top3": [
+        {
+          "label": "อะไร_var_1",
+          "display_th": "อะไร",
+          "prob": 0.4955
+        },
+        {
+          "label": "น้า_var_1",
+          "display_th": "น้า",
+          "prob": 0.1682
+        },
+        {
+          "label": "ที่ไหน_var_1",
+          "display_th": "ที่ไหน",
+          "prob": 0.0371
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "low_conf"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.5333,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 124,
+        "processed_frames": 120,
+        "fps": 28.667,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/อะไร_var_1/03.MOV",
+      "filename": "03.MOV",
+      "true_label": "อะไร_var_1",
+      "true_display_th": "อะไร",
+      "pred_label": "อะไร_var_1",
+      "pred_display_th": "อะไร",
+      "top1_conf": 0.6778,
+      "margin": 0.6223,
+      "p_null": 0.0036,
+      "top3": [
+        {
+          "label": "อะไร_var_1",
+          "display_th": "อะไร",
+          "prob": 0.6778
+        },
+        {
+          "label": "น้า_var_1",
+          "display_th": "น้า",
+          "prob": 0.0555
+        },
+        {
+          "label": "ที่ไหน_var_1",
+          "display_th": "ที่ไหน",
+          "prob": 0.0437
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "low_conf"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.5,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 151,
+        "processed_frames": 120,
+        "fps": 28.896,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/เธอ_บุลคคลที่สาม/01.MOV",
+      "filename": "01.MOV",
+      "true_label": "เธอ_บุลคคลที่สาม",
+      "true_display_th": "เธอ",
+      "pred_label": "เธอ_บุลคคลที่สาม",
+      "pred_display_th": "เธอ",
+      "top1_conf": 0.9244,
+      "margin": 0.919,
+      "p_null": 0.0006,
+      "top3": [
+        {
+          "label": "เธอ_บุลคคลที่สาม",
+          "display_th": "เธอ",
+          "prob": 0.9244
+        },
+        {
+          "label": "อะไร_var_1",
+          "display_th": "อะไร",
+          "prob": 0.0054
+        },
+        {
+          "label": "ตลาด_var_1",
+          "display_th": "ตลาด",
+          "prob": 0.0037
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.6,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 79,
+        "processed_frames": 79,
+        "fps": 27.707,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/เธอ_บุลคคลที่สาม/02.MOV",
+      "filename": "02.MOV",
+      "true_label": "เธอ_บุลคคลที่สาม",
+      "true_display_th": "เธอ",
+      "pred_label": "เธอ_บุลคคลที่สาม",
+      "pred_display_th": "เธอ",
+      "top1_conf": 0.8977,
+      "margin": 0.8898,
+      "p_null": 0.0008,
+      "top3": [
+        {
+          "label": "เธอ_บุลคคลที่สาม",
+          "display_th": "เธอ",
+          "prob": 0.8977
+        },
+        {
+          "label": "ตลาด_var_1",
+          "display_th": "ตลาด",
+          "prob": 0.0079
+        },
+        {
+          "label": "อะไร_var_1",
+          "display_th": "อะไร",
+          "prob": 0.0056
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.7333,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 84,
+        "processed_frames": 84,
+        "fps": 26.618,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/เธอ_บุลคคลที่สาม/03.MOV",
+      "filename": "03.MOV",
+      "true_label": "เธอ_บุลคคลที่สาม",
+      "true_display_th": "เธอ",
+      "pred_label": "เธอ_บุลคคลที่สาม",
+      "pred_display_th": "เธอ",
+      "top1_conf": 0.9239,
+      "margin": 0.9192,
+      "p_null": 0.0006,
+      "top3": [
+        {
+          "label": "เธอ_บุลคคลที่สาม",
+          "display_th": "เธอ",
+          "prob": 0.9239
+        },
+        {
+          "label": "อะไร_var_1",
+          "display_th": "อะไร",
+          "prob": 0.0047
+        },
+        {
+          "label": "วันนี้_var_1",
+          "display_th": "วันนี้",
+          "prob": 0.0039
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.6167,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 92,
+        "processed_frames": 92,
+        "fps": 27.946,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/เหนื่อย_var_1/01.MOV",
+      "filename": "01.MOV",
+      "true_label": "เหนื่อย_var_1",
+      "true_display_th": "เหนื่อย",
+      "pred_label": "null_act",
+      "pred_display_th": "ว่าง / ไม่ใช่ท่าภาษามือ",
+      "top1_conf": 0.1846,
+      "margin": 0.056,
+      "p_null": 0.1846,
+      "top3": [
+        {
+          "label": "null_act",
+          "display_th": "ว่าง / ไม่ใช่ท่าภาษามือ",
+          "prob": 0.1846
+        },
+        {
+          "label": "เหนื่อย_var_1",
+          "display_th": "เหนื่อย",
+          "prob": 0.1286
+        },
+        {
+          "label": "ร้อน_สองมือ",
+          "display_th": "ร้อน",
+          "prob": 0.0934
+        }
+      ],
+      "correct_raw": false,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "pred_null",
+        "low_conf",
+        "low_margin"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.5,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 109,
+        "processed_frames": 109,
+        "fps": 28.703,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/เหนื่อย_var_1/02.MOV",
+      "filename": "02.MOV",
+      "true_label": "เหนื่อย_var_1",
+      "true_display_th": "เหนื่อย",
+      "pred_label": "null_act",
+      "pred_display_th": "ว่าง / ไม่ใช่ท่าภาษามือ",
+      "top1_conf": 0.194,
+      "margin": 0.0706,
+      "p_null": 0.194,
+      "top3": [
+        {
+          "label": "null_act",
+          "display_th": "ว่าง / ไม่ใช่ท่าภาษามือ",
+          "prob": 0.194
+        },
+        {
+          "label": "ร้อน_สองมือ",
+          "display_th": "ร้อน",
+          "prob": 0.1234
+        },
+        {
+          "label": "เหนื่อย_var_1",
+          "display_th": "เหนื่อย",
+          "prob": 0.1051
+        }
+      ],
+      "correct_raw": false,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "pred_null",
+        "low_conf",
+        "low_margin"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.6,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 93,
+        "processed_frames": 93,
+        "fps": 27.13,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/เหนื่อย_var_1/03.MOV",
+      "filename": "03.MOV",
+      "true_label": "เหนื่อย_var_1",
+      "true_display_th": "เหนื่อย",
+      "pred_label": "ร้อน_สองมือ",
+      "pred_display_th": "ร้อน",
+      "top1_conf": 0.1241,
+      "margin": 0.0053,
+      "p_null": 0.1017,
+      "top3": [
+        {
+          "label": "ร้อน_สองมือ",
+          "display_th": "ร้อน",
+          "prob": 0.1241
+        },
+        {
+          "label": "เรียน_var_1",
+          "display_th": "เรียน",
+          "prob": 0.1188
+        },
+        {
+          "label": "null_act",
+          "display_th": "ว่าง / ไม่ใช่ท่าภาษามือ",
+          "prob": 0.1017
+        }
+      ],
+      "correct_raw": false,
+      "in_top3": false,
+      "accepted": false,
+      "reject_reasons": [
+        "low_conf",
+        "low_margin"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.6333,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 264,
+        "processed_frames": 120,
+        "fps": 28.464,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/โรงเรียน_var_1/01.MOV",
+      "filename": "01.MOV",
+      "true_label": "โรงเรียน_var_1",
+      "true_display_th": "โรงเรียน",
+      "pred_label": "โรงเรียน_var_1",
+      "pred_display_th": "โรงเรียน",
+      "top1_conf": 0.5739,
+      "margin": 0.4401,
+      "p_null": 0.0008,
+      "top3": [
+        {
+          "label": "โรงเรียน_var_1",
+          "display_th": "โรงเรียน",
+          "prob": 0.5739
+        },
+        {
+          "label": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+          "display_th": "ขอโทษ",
+          "prob": 0.1338
+        },
+        {
+          "label": "แต่งงาน_var_1",
+          "display_th": "แต่งงาน",
+          "prob": 0.0317
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "low_conf"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.65,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 123,
+        "processed_frames": 120,
+        "fps": 28.427,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/โรงเรียน_var_1/02.MOV",
+      "filename": "02.MOV",
+      "true_label": "โรงเรียน_var_1",
+      "true_display_th": "โรงเรียน",
+      "pred_label": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+      "pred_display_th": "ขอโทษ",
+      "top1_conf": 0.5249,
+      "margin": 0.4282,
+      "p_null": 0.001,
+      "top3": [
+        {
+          "label": "ขอโทษ_อายุเท่ากันหรือน้อยกว่า",
+          "display_th": "ขอโทษ",
+          "prob": 0.5249
+        },
+        {
+          "label": "โรงเรียน_var_1",
+          "display_th": "โรงเรียน",
+          "prob": 0.0968
+        },
+        {
+          "label": "แต่งงาน_var_1",
+          "display_th": "แต่งงาน",
+          "prob": 0.035
+        }
+      ],
+      "correct_raw": false,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "low_conf"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.5667,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 144,
+        "processed_frames": 120,
+        "fps": 29.307,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/โรงเรียน_var_1/03.MOV",
+      "filename": "03.MOV",
+      "true_label": "โรงเรียน_var_1",
+      "true_display_th": "โรงเรียน",
+      "pred_label": "โรงเรียน_var_1",
+      "pred_display_th": "โรงเรียน",
+      "top1_conf": 0.3143,
+      "margin": 0.2269,
+      "p_null": 0.0019,
+      "top3": [
+        {
+          "label": "โรงเรียน_var_1",
+          "display_th": "โรงเรียน",
+          "prob": 0.3143
+        },
+        {
+          "label": "กรุงเทพ_var_1",
+          "display_th": "กรุงเทพ",
+          "prob": 0.0874
+        },
+        {
+          "label": "เช้า_var_1",
+          "display_th": "เช้า",
+          "prob": 0.076
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": false,
+      "reject_reasons": [
+        "low_conf",
+        "low_margin"
+      ],
+      "feature_stats": {
+        "hand_present_ratio": 0.6333,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 128,
+        "processed_frames": 120,
+        "fps": 28.571,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ไป_var_2/01.MOV",
+      "filename": "01.MOV",
+      "true_label": "ไป_var_2",
+      "true_display_th": "ไป",
+      "pred_label": "ไป_var_2",
+      "pred_display_th": "ไป",
+      "top1_conf": 0.9523,
+      "margin": 0.9493,
+      "p_null": 0.0002,
+      "top3": [
+        {
+          "label": "ไป_var_2",
+          "display_th": "ไป",
+          "prob": 0.9523
+        },
+        {
+          "label": "ฉัน_var_1",
+          "display_th": "ฉัน (ทั่วไป)",
+          "prob": 0.0029
+        },
+        {
+          "label": "พี่_var_1",
+          "display_th": "พี่",
+          "prob": 0.002
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.6,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 87,
+        "processed_frames": 87,
+        "fps": 27.724,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ไป_var_2/02.MOV",
+      "filename": "02.MOV",
+      "true_label": "ไป_var_2",
+      "true_display_th": "ไป",
+      "pred_label": "ไป_var_2",
+      "pred_display_th": "ไป",
+      "top1_conf": 0.8643,
+      "margin": 0.8572,
+      "p_null": 0.0003,
+      "top3": [
+        {
+          "label": "ไป_var_2",
+          "display_th": "ไป",
+          "prob": 0.8643
+        },
+        {
+          "label": "ไม่_var_1",
+          "display_th": "ไม่",
+          "prob": 0.0071
+        },
+        {
+          "label": "น้า_var_1",
+          "display_th": "น้า",
+          "prob": 0.0065
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.6667,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 103,
+        "processed_frames": 103,
+        "fps": 27.209,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    },
+    {
+      "path": "ml/data/test_unseen/ไป_var_2/03.MOV",
+      "filename": "03.MOV",
+      "true_label": "ไป_var_2",
+      "true_display_th": "ไป",
+      "pred_label": "ไป_var_2",
+      "pred_display_th": "ไป",
+      "top1_conf": 0.7507,
+      "margin": 0.7276,
+      "p_null": 0.0006,
+      "top3": [
+        {
+          "label": "ไป_var_2",
+          "display_th": "ไป",
+          "prob": 0.7507
+        },
+        {
+          "label": "พี่_var_1",
+          "display_th": "พี่",
+          "prob": 0.0231
+        },
+        {
+          "label": "น้า_var_1",
+          "display_th": "น้า",
+          "prob": 0.0193
+        }
+      ],
+      "correct_raw": true,
+      "in_top3": true,
+      "accepted": true,
+      "reject_reasons": [],
+      "feature_stats": {
+        "hand_present_ratio": 0.6333,
+        "face_present_ratio": 1.0
+      },
+      "video_meta": {
+        "total_frames": 114,
+        "processed_frames": 114,
+        "fps": 28.382,
+        "height": 1080,
+        "width": 1920,
+        "cv2_orientation_auto": 1.0,
+        "cv2_orientation_meta": 0.0,
+        "ffprobe_rotation": null,
+        "manual_rotation_applied": 0
+      }
+    }
+  ]
+}

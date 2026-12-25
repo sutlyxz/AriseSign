@@ -1,0 +1,14 @@
+# Core scientific & ML stack
+numpy>=1.26
+scikit-learn>=1.4
+matplotlib>=3.8
+tqdm>=4.66
+
+# Video & landmark extraction (eval.py)
+opencv-python>=4.9
+mediapipe>=0.10.14
+
+# Training & ONNX export/inference
+torch>=2.2
+onnx>=1.16
+onnxruntime>=1.17
