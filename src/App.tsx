@@ -3,6 +3,7 @@ import { CameraStage } from './components/CameraStage';
 import { ControlPanel } from './components/ControlPanel';
 import { EffectSelector } from './components/EffectSelector';
 import { Header } from './components/Header';
+import { HyperModeModal } from './components/HyperModeModal';
 import {
   isGlobalSoundEnabled,
   setGlobalSoundEnabled,
@@ -15,6 +16,7 @@ import './App.css';
 
 export function App() {
   const [hyperMode, setHyperMode] = useState<boolean>(false);
+  const [isHyperModalOpen, setIsHyperModalOpen] = useState<boolean>(false);
   const [isCameraOn, setIsCameraOn] = useState<boolean>(false);
   const [debugLandmarks, setDebugLandmarks] = useState<boolean>(true);
   const [soundEnabled, setSoundEnabled] = useState<boolean>(() =>
@@ -101,6 +103,23 @@ export function App() {
     }, 1400);
   }, [videoRef, canvasRef, status, activeEffect?.id]);
 
+  const handleToggleHyperMode = useCallback(() => {
+    if (hyperMode) {
+      setHyperMode(false);
+    } else {
+      setIsHyperModalOpen(true);
+    }
+  }, [hyperMode]);
+
+  const handleHyperAuthSuccess = useCallback(() => {
+    setIsHyperModalOpen(false);
+    setHyperMode(true);
+  }, []);
+
+  const handleHyperModalClose = useCallback(() => {
+    setIsHyperModalOpen(false);
+  }, []);
+
   return (
     <div
       className={`studio-app ${hyperMode ? 'hyper-mode' : ''}`}
@@ -109,7 +128,7 @@ export function App() {
       <div className="studio-shell">
         <Header
           hyperMode={hyperMode}
-          onToggleHyperMode={() => setHyperMode((prev) => !prev)}
+          onToggleHyperMode={handleToggleHyperMode}
         />
 
         <main className="studio-main">
@@ -146,6 +165,12 @@ export function App() {
           </div>
         </main>
       </div>
+
+      <HyperModeModal
+        isOpen={isHyperModalOpen}
+        onSuccess={handleHyperAuthSuccess}
+        onClose={handleHyperModalClose}
+      />
     </div>
   );
 }

@@ -1,0 +1,366 @@
+.sl-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(1, 5, 14, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  animation: sl-backdrop-in 0.2s ease-out;
+}
+
+.sl-modal-window {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  padding: 28px 28px 24px;
+  background:
+    linear-gradient(180deg, rgba(8, 25, 54, 0.92) 0%, rgba(2, 10, 24, 0.96) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.72);
+  border-radius: 3px;
+  box-shadow:
+    0 0 0 1px rgba(0, 168, 255, 0.22),
+    0 0 28px rgba(0, 168, 255, 0.34),
+    0 0 72px rgba(0, 168, 255, 0.14),
+    inset 0 0 26px rgba(0, 168, 255, 0.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  overflow: hidden;
+  animation: sl-window-in 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Subtle circuit / scanline geometric grid overlay */
+.sl-modal-window::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(56, 189, 248, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.055) 1px, transparent 1px),
+    linear-gradient(
+      125deg,
+      transparent 0%,
+      transparent 44%,
+      rgba(0, 168, 255, 0.07) 44.5%,
+      transparent 45%,
+      transparent 68%,
+      rgba(56, 189, 248, 0.06) 68.5%,
+      transparent 69%
+    );
+  background-size:
+    28px 28px,
+    28px 28px,
+    100% 100%;
+  opacity: 0.9;
+}
+
+/* Top & bottom holographic energy edge lines */
+.sl-modal-window::after {
+  content: '';
+  position: absolute;
+  left: 16%;
+  right: 16%;
+  top: 0;
+  height: 2px;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(56, 189, 248, 0.95),
+    transparent
+  );
+  box-shadow: 0 0 12px rgba(0, 168, 255, 0.85);
+}
+
+.sl-modal-bottom-bar {
+  position: absolute;
+  left: 16%;
+  right: 16%;
+  bottom: 0;
+  height: 2px;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(56, 189, 248, 0.85),
+    transparent
+  );
+  box-shadow: 0 0 12px rgba(0, 168, 255, 0.75);
+}
+
+/* Corner brackets */
+.sl-corner {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+  border-color: #38bdf8;
+  border-style: solid;
+  filter: drop-shadow(0 0 6px rgba(0, 168, 255, 0.8));
+}
+
+.sl-corner--tl {
+  top: 6px;
+  left: 6px;
+  border-width: 2px 0 0 2px;
+}
+
+.sl-corner--tr {
+  top: 6px;
+  right: 6px;
+  border-width: 2px 2px 0 0;
+}
+
+.sl-corner--bl {
+  bottom: 6px;
+  left: 6px;
+  border-width: 0 0 2px 2px;
+}
+
+.sl-corner--br {
+  bottom: 6px;
+  right: 6px;
+  border-width: 0 2px 2px 0;
+}
+
+.sl-modal-window.is-error {
+  border-color: rgba(255, 77, 90, 0.85);
+  box-shadow:
+    0 0 0 1px rgba(255, 77, 90, 0.35),
+    0 0 30px rgba(255, 77, 90, 0.35),
+    inset 0 0 22px rgba(255, 77, 90, 0.14);
+}
+
+.sl-modal-window.is-error .sl-corner {
+  border-color: #ff4d5a;
+  filter: drop-shadow(0 0 6px rgba(255, 77, 90, 0.8));
+}
+
+.sl-modal-shake {
+  animation: sl-shake 0.38s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+.sl-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 3px;
+  color: rgba(154, 212, 255, 0.72);
+  border: 1px solid transparent;
+  transition:
+    color 0.18s ease,
+    border-color 0.18s ease,
+    background-color 0.18s ease;
+}
+
+.sl-modal-close:hover {
+  color: #e8f6ff;
+  border-color: rgba(56, 189, 248, 0.55);
+  background: rgba(56, 189, 248, 0.12);
+}
+
+.sl-modal-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Header bar: bordered rectangle with circular ! icon and glowing NOTIFICATION */
+.sl-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 18px;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 168, 255, 0.08),
+    rgba(56, 189, 248, 0.18),
+    rgba(0, 168, 255, 0.08)
+  );
+  border: 1px solid rgba(56, 189, 248, 0.68);
+  box-shadow:
+    0 0 14px rgba(0, 168, 255, 0.22),
+    inset 0 0 12px rgba(0, 168, 255, 0.14);
+}
+
+.sl-modal-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #38bdf8;
+  color: #e8f6ff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow:
+    0 0 10px rgba(0, 168, 255, 0.65),
+    inset 0 0 6px rgba(56, 189, 248, 0.35);
+  text-shadow: 0 0 8px rgba(56, 189, 248, 0.9);
+}
+
+.sl-modal-title {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #e8f6ff;
+  text-shadow:
+    0 0 10px rgba(56, 189, 248, 0.85),
+    0 0 22px rgba(0, 168, 255, 0.45);
+}
+
+/* Body copy */
+.sl-modal-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+
+.sl-modal-heading {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #f0f9ff;
+  text-shadow: 0 0 12px rgba(56, 189, 248, 0.42);
+}
+
+.sl-modal-subtitle {
+  font-size: 13px;
+  color: #9ad4ff;
+  letter-spacing: 0.03em;
+}
+
+/* Slim rectangular password input */
+.sl-modal-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: 10px;
+}
+
+.sl-modal-input {
+  width: 196px;
+  height: 42px;
+  padding: 0 14px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.55em;
+  text-indent: 0.55em;
+  color: #e8f6ff;
+  background: rgba(2, 12, 28, 0.82);
+  border: 1px solid rgba(56, 189, 248, 0.7);
+  border-radius: 2px;
+  outline: none;
+  box-shadow:
+    0 0 12px rgba(0, 168, 255, 0.16),
+    inset 0 0 10px rgba(0, 168, 255, 0.12);
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    background-color 0.18s ease;
+}
+
+.sl-modal-input:focus {
+  border-color: #7dd3fc;
+  background: rgba(4, 18, 42, 0.92);
+  box-shadow:
+    0 0 16px rgba(0, 168, 255, 0.42),
+    inset 0 0 12px rgba(56, 189, 248, 0.18);
+}
+
+.sl-modal-input.is-error,
+.sl-modal-input.is-error:focus {
+  border-color: #ff4d5a;
+  color: #ffd6d9;
+  box-shadow:
+    0 0 16px rgba(255, 77, 90, 0.55),
+    inset 0 0 10px rgba(255, 77, 90, 0.22);
+}
+
+.sl-modal-error {
+  min-height: 18px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #ff5c67;
+  text-shadow: 0 0 10px rgba(255, 77, 90, 0.65);
+}
+
+.sl-modal-hint {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: rgba(154, 212, 255, 0.62);
+  text-align: center;
+}
+
+@keyframes sl-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes sl-window-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes sl-shake {
+  10%,
+  90% {
+    transform: translate3d(-2px, 0, 0);
+  }
+  20%,
+  80% {
+    transform: translate3d(4px, 0, 0);
+  }
+  30%,
+  50%,
+  70% {
+    transform: translate3d(-6px, 0, 0);
+  }
+  40%,
+  60% {
+    transform: translate3d(6px, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sl-modal-backdrop,
+  .sl-modal-window,
+  .sl-modal-shake {
+    animation: none;
+  }
+}
